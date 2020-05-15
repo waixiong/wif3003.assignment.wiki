@@ -8,3 +8,5 @@ Welcome to the
 ### [Group Formation](https://share.nuclino.com/p/Groupteam-formation-responsibility-and-contribution-of-each-member-WClNhZ1TG0jrY8fQ1fWD9x)
 
 ### [Project Planning](https://share.nuclino.com/p/Project-planning-4y21VnAbuaNTyP0Mb-zG26)
+
+### [Selection of development tool](https://share.nuclino.com/p/Selection-of-development-tool-RZFqblNoJoyMe5GrYbuB1m)
