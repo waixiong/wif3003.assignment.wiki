@@ -10,3 +10,9 @@ Welcome to the
 ### [Project Planning](https://share.nuclino.com/p/Project-planning-4y21VnAbuaNTyP0Mb-zG26)
 
 ### [Selection of development tool](https://share.nuclino.com/p/Selection-of-development-tool-RZFqblNoJoyMe5GrYbuB1m)
+
+### [Progress of project](https://share.nuclino.com/p/Progress-of-project-t2CwN0OoeqAgh5VbBIxF37)
+
+### [Program design](https://share.nuclino.com/p/Program-design-OZtQJBLT5vRVVJfzy5fp0j)
+
+### [Issues encountered and solutions](https://share.nuclino.com/p/Issues-encountered-and-solutions-Q2QJz285lnMbrZeNRN3puZ)
