@@ -16,3 +16,6 @@ Welcome to the
 ### [Program design](https://share.nuclino.com/p/Program-design-OZtQJBLT5vRVVJfzy5fp0j)
 
 ### [Issues encountered and solutions](https://share.nuclino.com/p/Issues-encountered-and-solutions-Q2QJz285lnMbrZeNRN3puZ)
+
+
+#### [short demo video](https://waixiong.github.io/wif3003.assignment/assets/w9Video.webm)
