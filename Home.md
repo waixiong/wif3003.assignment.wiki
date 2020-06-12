@@ -18,4 +18,4 @@ Welcome to the
 ### [Issues encountered and solutions](https://share.nuclino.com/p/Issues-encountered-and-solutions-Q2QJz285lnMbrZeNRN3puZ)
 
 
-#### [short demo video](https://waixiong.github.io/wif3003.assignment/assets/w9Video.webm)
+#### [short demo video (week 9)](https://waixiong.github.io/wif3003.assignment/assets/w9Video.webm)
